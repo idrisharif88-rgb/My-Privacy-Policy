@@ -39,8 +39,7 @@
   <li>your app progress and settings (reading position, starred verses, quizzes, counters, khatma record, memorization program, ijaza chains and notes, and the names and WhatsApp/Telegram contacts of teachers you add);</li>
   <li>voice recordings you make in the memorization section and in the counter;</li>
   <li>ijaza PDF files you attach.</li>
-  <li>your library searches and reading places, the verses you read each day, your reminder times, and the city you choose for prayer times (you pick it from a list; the app never reads your location);</li>
-  <li>documents and photos you add to “My documents”, where this section is open to your account.</li>
+  <li>the verses you read each day and your reminder times;</li>
 </ul>
 <p>The server is operated by the developer and reached over an encrypted connection (HTTPS) through Cloudflare, a network provider. New accounts are approved by the developer, who can see the list of accounts (name, email, registration date). As the operator, the developer can technically access stored data and does so only to run, secure and repair the service. To block repeated failed sign-ins, the server briefly uses your IP address in memory; it is not stored with your account. For security, the server keeps a log of refused requests (for example a wrong password, or an attempt to open the developer's pages) and of sensitive account actions (new account, new device, password change, account deletion): the time, the request, the account name used, the first part of the IP address and the device or browser name. It never contains passwords or your app content, is read only by the developer, and is deleted after 90 days. Normal use of the app is not logged.</p>
 
@@ -49,15 +48,15 @@
 
 <h3>5. Device permissions</h3>
 <ul>
-  <li><strong>Microphone:</strong> used only while you press record, to make your memorization or review recordings, or while you press the microphone to dictate a question to the assistant; dictation is turned into text by your phone's own speech service, and we receive only the text.</li>
-  <li><strong>Camera:</strong> used only when you choose to scan a QR code to move your data between devices, or to photograph a document for “My documents”.</li>
-  <li><strong>Notifications:</strong> used only for the reminders and alerts you choose (the daily memorization reminder, prayer times, and the nightly surah reminder); they are scheduled on your device.</li>
+  <li><strong>Microphone:</strong> used only while you press record or dictate.</li>
+  <li><strong>Camera:</strong> used only when you choose to scan a QR code to move your data between devices, or to photograph something you want to add.</li>
+  <li><strong>Notifications:</strong> used only for the reminders and alerts you choose; they are scheduled on your device.</li>
   <li><strong>Alarms and reminders:</strong> lets an alert you chose arrive at its exact minute. You allow it in your phone's settings and can turn it off there.</li>
 </ul>
 
 <h3>6. Other internet services</h3>
 <p>Quran recitation audio is streamed from everyayah.com and Quran text may be loaded from api.alquran.cloud. Like any website, these services receive your device's IP address when audio or text is requested. Links to WhatsApp or Telegram open only when you tap them.</p>
-<p>Tafsir text is loaded from api.quran.com when you open the tafsir page. Some features are open only to accounts the developer grants them to, and use Google's Gemini service through our server: the assistant (your question, the earlier messages of that chat, and the Quran or book passages found for it), listening to books (the book's text), and extracting text from a document (the document, only when you ask for it and approve). Your name, email and IP address are not sent to Gemini. Google processes this content to provide the service, under its own terms.</p>
+<p>Tafsir text is loaded from api.quran.com when you open the tafsir page. A few extra features are not public: they appear only for accounts the developer opens them to. What those accounts add there (such as searches, files, photos or a chosen city) is stored with their account like the data in section 3, and some of these features send the content you submit (a question, or a file you ask to be read) to Google's Gemini service through our server, without your name, email or IP address.</p>
 
 <h3>7. Error reports</h3>
 <p>To find and fix faults, the app sends a short error report to our server automatically when something goes wrong (a crash, or a sync that fails). A report contains the error message and the place in the app's code where it happened, the app version, the platform (Android or web), the phone model and Android version (or the browser name on the web), the time, and a random install ID created by the app (not a device identifier). If you are signed in, it also contains your account's email so the developer can help you. Reports never contain passwords, sign-in keys, your notes, recordings or other content; emails and keys that appear inside an error message are removed before it is sent. The server keeps the first part of your IP address only (the last part is cut) to block abuse. Reports are read only by the developer and are deleted automatically after 90 days. They are not used for advertising, analytics or tracking, and are not shared with anyone.</p>
@@ -106,8 +105,7 @@
   <li>تقدّمك وإعداداتك في التطبيق (موضع القراءة، الآيات المميّزة، الاختبارات، العدادات، سجلّ الختمات، برنامج الحفظ، أسانيد الإجازات وملاحظاتها، وأسماء المشايخ الذين تضيفهم وأرقامهم في واتساب أو تيليجرام)؛</li>
   <li>التسجيلات الصوتية التي تسجّلها في قسم الحفظ وفي العدّاد؛</li>
   <li>ملفات الإجازات (PDF) التي ترفقها.</li>
-  <li>بحثك في المكتبة ومواضع قراءتك، والآيات التي تقرؤها كل يوم، وأوقات تذكيرك، والمدينة التي تختارها لمواقيت الصلاة (تختارها من قائمة، ولا يقرأ التطبيق موقعك أبداً)؛</li>
-  <li>المستندات والصور التي تضيفها إلى «وثائقي»، لمن فُتح له هذا القسم.</li>
+  <li>الآيات التي تقرؤها كل يوم وأوقات تذكيرك؛</li>
 </ul>
 <p>يدير الخادمَ مطوّرُ التطبيق، ويُتّصل به عبر اتصال مشفّر (HTTPS) من خلال Cloudflare مزوّد الشبكة. يوافق المطوّر على الحسابات الجديدة ويرى قائمتها (الاسم، البريد، تاريخ التسجيل). وبصفته مشغّل الخادم يستطيع تقنياً الوصول إلى البيانات المخزّنة، ولا يفعل ذلك إلا لتشغيل الخدمة وحمايتها وإصلاحها. ولصدّ محاولات الدخول الفاشلة المتكرّرة يستعمل الخادم عنوان IP لجهازك مؤقتاً في الذاكرة، ولا يُحفظ مع حسابك. ولأغراض الأمان يحفظ الخادم سجلاً بالطلبات المرفوضة (ككلمة سرّ خاطئة، أو محاولة فتح صفحات المطوّر) وبأفعال الحساب الحسّاسة (حساب جديد، جهاز جديد، تغيير كلمة السر، حذف حساب): الوقت، والطلب، واسم الحساب المستعمل، والجزء الأول من عنوان IP، واسم الجهاز أو المتصفح. لا يحوي كلمات سرّ ولا محتوى التطبيق، ولا يطّلع عليه إلا المطوّر، ويُحذف بعد ٩٠ يوماً. ولا يُسجَّل الاستعمال العادي للتطبيق.</p>
 
@@ -116,15 +114,15 @@
 
 <h3>٥. صلاحيات الجهاز</h3>
 <ul>
-  <li><strong>الميكروفون:</strong> يُستعمل فقط حين تضغط زرّ التسجيل لتسجيل حفظك أو مراجعتك، أو حين تضغط الميكروفون لتملي سؤالاً على «المساعد»؛ وتحوّل خدمةُ الكلام في هاتفك إملاءك إلى نصّ، ولا يصلنا إلا النصّ.</li>
-  <li><strong>الكاميرا:</strong> تُستعمل فقط حين تختار مسح رمز QR لنقل بياناتك بين جهازين، أو تصوير مستند لقسم «وثائقي».</li>
-  <li><strong>الإشعارات:</strong> تُستعمل فقط للتذكيرات والتنبيهات التي تختارها (تذكير الحفظ اليومي، ومواقيت الصلاة، وتذكير السورة الليلي)، وتُجدول على جهازك.</li>
+  <li><strong>الميكروفون:</strong> يُستعمل فقط حين تضغط زرّ التسجيل أو الإملاء.</li>
+  <li><strong>الكاميرا:</strong> تُستعمل فقط حين تختار مسح رمز QR لنقل بياناتك بين جهازين، أو تصوير ما تريد إضافته.</li>
+  <li><strong>الإشعارات:</strong> تُستعمل فقط للتذكيرات والتنبيهات التي تختارها، وتُجدول على جهازك.</li>
   <li><strong>المنبّهات والتذكيرات:</strong> ليصل التنبيه الذي اخترته في دقيقته. تسمح بها من إعدادات هاتفك، وتلغيها منها.</li>
 </ul>
 
 <h3>٦. خدمات إنترنت أخرى</h3>
 <p>تُشغَّل التلاوات الصوتية من everyayah.com، وقد يُحمَّل نص القرآن من api.alquran.cloud. وكأي موقع، تتلقّى هذه الخدمات عنوان IP لجهازك عند طلب الصوت أو النص. ولا تُفتح روابط واتساب أو تيليجرام إلا حين تضغط عليها.</p>
-<p>ويُحمَّل نصّ التفسير من api.quran.com حين تفتح صفحة التفسير. وبعض الميزات لا تُفتح إلا لحسابات يمنحها المطوّر إيّاها، وتستعمل خدمة Gemini من جوجل عبر خادمنا: «المساعد» (سؤالك، وما سبقه في المحادثة نفسها، وما وُجد له من آيات أو نصوص كتب)، والاستماع إلى الكتب (نصّ الكتاب)، واستخراج النصّ من مستند (المستند نفسه، حين تطلب ذلك وتوافق فقط). ولا يُرسل إلى Gemini اسمك ولا بريدك ولا عنوان IP لجهازك. وتعالج جوجل هذا المحتوى لتقديم الخدمة وفق شروطها.</p>
+<p>ويُحمَّل نصّ التفسير من api.quran.com حين تفتح صفحة التفسير. وثمّة ميزات إضافية قليلة ليست عامّة: لا تظهر إلا لحسابات يفتحها لها المطوّر. وما تضيفه هذه الحسابات فيها (كبحث أو ملفات أو صور أو مدينة مختارة) يُحفظ مع حسابها كبيانات البند ٣، وبعضها يرسل ما تقدّمه (سؤالاً، أو ملفاً تطلب قراءته) إلى خدمة Gemini من جوجل عبر خادمنا، بلا اسمك ولا بريدك ولا عنوان IP لجهازك.</p>
 
 <h3>٧. تقارير الأخطاء</h3>
 <p>لاكتشاف الأعطال وإصلاحها، يرسل التطبيق تلقائياً تقريراً قصيراً إلى خادمنا حين يقع خطأ (توقّف مفاجئ، أو مزامنة تفشل). يحوي التقرير رسالة الخطأ وموضعه في شيفرة التطبيق، ورقم الإصدار، والمنصّة (أندرويد أو الموقع)، وطراز الهاتف وإصدار أندرويد (أو اسم المتصفح في الموقع)، والوقت، ومعرّف تثبيت عشوائياً يُنشئه التطبيق (ليس معرّف الجهاز). وإن كنت داخلاً بحسابك يحوي بريد حسابك ليتمكّن المطوّر من مساعدتك. لا يحوي التقرير كلمات سرّ ولا مفاتيح دخول ولا ملاحظاتك ولا تسجيلاتك ولا أيّ محتوى لك، وما يظهر داخل رسالة الخطأ من بريد أو مفتاح يُحذف قبل الإرسال. ويحفظ الخادم الجزء الأول من عنوان IP فقط (يُقطع آخره) لمنع الإساءة. لا يطّلع على التقارير إلا المطوّر، وتُحذف تلقائياً بعد ٩٠ يوماً. ولا تُستعمل لإعلانات ولا تحليلات ولا تتبّع، ولا تُشارك مع أحد.</p>
